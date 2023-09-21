@@ -8,3 +8,5 @@ https://gist.github.com/gilbertalgordo
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/pages/pages-build-deployment)
 
+[![Codespaces Prebuilds](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/codespaces/create_codespaces_prebuilds/badge.svg)](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/codespaces/create_codespaces_prebuilds)
+
