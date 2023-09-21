@@ -10,3 +10,5 @@ https://gist.github.com/gilbertalgordo
 
 [![Codespaces Prebuilds](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/codespaces/create_codespaces_prebuilds/badge.svg)](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/codespaces/create_codespaces_prebuilds)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/bitcoin-wallet/actions/workflows/msvc.yml)
+
